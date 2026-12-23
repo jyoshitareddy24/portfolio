@@ -168,7 +168,7 @@ function Navbar() {
           {/* Resume Download Button */}
 
           <a
-            href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
             download="Addi_Jyoshita_Resume.pdf"
             className="resume-btn"
             onClick={() => setMenuOpen(false)}
