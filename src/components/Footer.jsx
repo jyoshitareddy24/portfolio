@@ -320,7 +320,7 @@ function Footer() {
             >
 
               <a
-                href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
                 download="Addi_Jyoshita_Resume.pdf"
                 className="secondary-btn"
               >
